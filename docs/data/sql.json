@@ -1,58 +1,58 @@
 {
- "run_date": "2026-11-29",
- "nights_loaded": 57,
- "daily_rows": 942,
- "revisions": 212,
+ "run_date": "2026-12-01",
+ "nights_loaded": 58,
+ "daily_rows": 950,
+ "revisions": 248,
  "server": "Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) \n\tNov  4 2026 14:09:11 \n\tCopyright (C) 2022 Microsoft Corporation\n\tDeveloper Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>",
- "gage_nights_checked": 456,
- "gage_nights_matched": 456,
+ "gage_nights_checked": 464,
+ "gage_nights_matched": 464,
  "agreement": [
   {
    "site_id": "11264500",
-   "job_mean_30": 27.94,
-   "sql_mean_30": 27.94,
+   "job_mean_30": 30.1,
+   "sql_mean_30": 30.1,
    "job_min_30": 6.69,
    "sql_min_30": 6.69,
-   "job_max_30": 63.0,
-   "sql_max_30": 63.0,
-   "job_trend_pct": 76.3,
-   "sql_trend_pct": 76.3,
+   "job_max_30": 71.4,
+   "sql_max_30": 71.4,
+   "job_trend_pct": 58.1,
+   "sql_trend_pct": 58.1,
    "verdict": "MATCH"
   },
   {
    "site_id": "11266500",
-   "job_mean_30": 44.9,
-   "sql_mean_30": 44.9,
-   "job_min_30": 18.8,
-   "sql_min_30": 18.8,
-   "job_max_30": 99.7,
-   "sql_max_30": 99.7,
-   "job_trend_pct": 64.0,
-   "sql_trend_pct": 64.0,
+   "job_mean_30": 48.38,
+   "sql_mean_30": 48.38,
+   "job_min_30": 20.8,
+   "sql_min_30": 20.8,
+   "job_max_30": 123.0,
+   "sql_max_30": 123.0,
+   "job_trend_pct": 63.4,
+   "sql_trend_pct": 63.4,
    "verdict": "MATCH"
   },
   {
    "site_id": "11274790",
-   "job_mean_30": 34.55,
-   "sql_mean_30": 34.55,
-   "job_min_30": 11.4,
-   "sql_min_30": 11.4,
-   "job_max_30": 78.2,
-   "sql_max_30": 78.2,
-   "job_trend_pct": 49.4,
-   "sql_trend_pct": 49.4,
+   "job_mean_30": 37.08,
+   "sql_mean_30": 37.08,
+   "job_min_30": 14.8,
+   "sql_min_30": 14.8,
+   "job_max_30": 87.2,
+   "sql_max_30": 87.2,
+   "job_trend_pct": 47.8,
+   "sql_trend_pct": 47.8,
    "verdict": "MATCH"
   },
   {
    "site_id": "11276500",
-   "job_mean_30": 55.12,
-   "sql_mean_30": 55.12,
+   "job_mean_30": 54.83,
+   "sql_mean_30": 54.83,
    "job_min_30": 52.6,
    "sql_min_30": 52.6,
-   "job_max_30": 61.2,
-   "sql_max_30": 61.2,
-   "job_trend_pct": -3.3,
-   "sql_trend_pct": -3.3,
+   "job_max_30": 57.1,
+   "sql_max_30": 57.1,
+   "job_trend_pct": -3.9,
+   "sql_trend_pct": -3.9,
    "verdict": "MATCH"
   },
   {
@@ -63,44 +63,44 @@
    "sql_min_30": 0.0,
    "job_max_30": 0.35,
    "sql_max_30": 0.35,
-   "job_trend_pct": -66.7,
-   "sql_trend_pct": -66.7,
+   "job_trend_pct": -85.7,
+   "sql_trend_pct": -85.7,
    "verdict": "MATCH"
   },
   {
    "site_id": "11289650",
-   "job_mean_30": 193.4,
-   "sql_mean_30": 193.4,
-   "job_min_30": 190.0,
-   "sql_min_30": 190.0,
-   "job_max_30": 200.0,
-   "sql_max_30": 200.0,
-   "job_trend_pct": -0.1,
-   "sql_trend_pct": -0.1,
+   "job_mean_30": 184.53,
+   "sql_mean_30": 184.53,
+   "job_min_30": 179.0,
+   "sql_min_30": 179.0,
+   "job_max_30": 194.0,
+   "sql_max_30": 194.0,
+   "job_trend_pct": -1.2,
+   "sql_trend_pct": -1.2,
    "verdict": "MATCH"
   },
   {
    "site_id": "11290000",
-   "job_mean_30": 174.53,
-   "sql_mean_30": 174.53,
+   "job_mean_30": 172.07,
+   "sql_mean_30": 172.07,
    "job_min_30": 146.0,
    "sql_min_30": 146.0,
    "job_max_30": 261.0,
    "sql_max_30": 261.0,
-   "job_trend_pct": -17.1,
-   "sql_trend_pct": -17.1,
+   "job_trend_pct": -19.1,
+   "sql_trend_pct": -19.1,
    "verdict": "MATCH"
   },
   {
    "site_id": "11303000",
-   "job_mean_30": 373.3,
-   "sql_mean_30": 373.3,
-   "job_min_30": 194.0,
-   "sql_min_30": 194.0,
+   "job_mean_30": 345.4,
+   "sql_mean_30": 345.4,
+   "job_min_30": 193.0,
+   "sql_min_30": 193.0,
    "job_max_30": 1050.0,
    "sql_max_30": 1050.0,
-   "job_trend_pct": -34.9,
-   "sql_trend_pct": -34.9,
+   "job_trend_pct": -33.7,
+   "sql_trend_pct": -33.7,
    "verdict": "MATCH"
   }
  ],
@@ -189,6 +189,294 @@
   }
  ],
  "recent_revisions": [
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-28",
+   "old_cfs": 191.0,
+   "new_cfs": 179.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-27",
+   "old_cfs": 193.0,
+   "new_cfs": 181.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-26",
+   "old_cfs": 193.0,
+   "new_cfs": 181.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-25",
+   "old_cfs": 192.0,
+   "new_cfs": 180.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-24",
+   "old_cfs": 194.0,
+   "new_cfs": 181.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-23",
+   "old_cfs": 192.0,
+   "new_cfs": 180.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-22",
+   "old_cfs": 193.0,
+   "new_cfs": 182.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-21",
+   "old_cfs": 193.0,
+   "new_cfs": 182.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-20",
+   "old_cfs": 192.0,
+   "new_cfs": 181.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-19",
+   "old_cfs": 192.0,
+   "new_cfs": 182.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-18",
+   "old_cfs": 193.0,
+   "new_cfs": 183.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-17",
+   "old_cfs": 193.0,
+   "new_cfs": 183.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-16",
+   "old_cfs": 193.0,
+   "new_cfs": 183.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-15",
+   "old_cfs": 193.0,
+   "new_cfs": 184.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-14",
+   "old_cfs": 194.0,
+   "new_cfs": 185.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-13",
+   "old_cfs": 193.0,
+   "new_cfs": 185.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-12",
+   "old_cfs": 192.0,
+   "new_cfs": 184.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-11",
+   "old_cfs": 193.0,
+   "new_cfs": 185.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-10",
+   "old_cfs": 190.0,
+   "new_cfs": 183.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-09",
+   "old_cfs": 194.0,
+   "new_cfs": 187.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-08",
+   "old_cfs": 193.0,
+   "new_cfs": 187.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-07",
+   "old_cfs": 194.0,
+   "new_cfs": 188.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-06",
+   "old_cfs": 195.0,
+   "new_cfs": 189.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-05",
+   "old_cfs": 194.0,
+   "new_cfs": 188.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-04",
+   "old_cfs": 192.0,
+   "new_cfs": 188.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-03",
+   "old_cfs": 193.0,
+   "new_cfs": 189.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-02",
+   "old_cfs": 198.0,
+   "new_cfs": 194.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-11-01",
+   "old_cfs": 195.0,
+   "new_cfs": 192.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-31",
+   "old_cfs": 195.0,
+   "new_cfs": 191.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-30",
+   "old_cfs": 200.0,
+   "new_cfs": 197.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-29",
+   "old_cfs": 226.0,
+   "new_cfs": 224.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-28",
+   "old_cfs": 220.0,
+   "new_cfs": 218.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-27",
+   "old_cfs": 219.0,
+   "new_cfs": 217.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-26",
+   "old_cfs": 218.0,
+   "new_cfs": 217.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-25",
+   "old_cfs": 431.0,
+   "new_cfs": 430.0,
+   "seen_on": "2026-12-01"
+  },
+  {
+   "short_name": "Tuolumne R bl La Grange",
+   "site_id": "11289650",
+   "flow_date": "2026-10-24",
+   "old_cfs": 721.0,
+   "new_cfs": 720.0,
+   "seen_on": "2026-12-01"
+  },
   {
    "short_name": "Big Creek nr Groveland",
    "site_id": "11284400",
@@ -380,294 +668,6 @@
    "old_cfs": 0.0,
    "new_cfs": 0.0,
    "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-28",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-27",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-26",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-25",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-24",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-23",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-22",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-21",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Big Creek nr Groveland",
-   "site_id": "11284400",
-   "flow_date": "2026-09-20",
-   "old_cfs": 0.0,
-   "new_cfs": 0.0,
-   "seen_on": "2026-11-19"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-07",
-   "old_cfs": 7.18,
-   "new_cfs": 7.18,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-06",
-   "old_cfs": 7.32,
-   "new_cfs": 7.32,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-05",
-   "old_cfs": 7.43,
-   "new_cfs": 7.43,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-04",
-   "old_cfs": 7.57,
-   "new_cfs": 7.57,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-03",
-   "old_cfs": 7.81,
-   "new_cfs": 7.81,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-02",
-   "old_cfs": 7.87,
-   "new_cfs": 7.87,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-01",
-   "old_cfs": 8.15,
-   "new_cfs": 8.15,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-30",
-   "old_cfs": 8.33,
-   "new_cfs": 8.33,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-29",
-   "old_cfs": 8.55,
-   "new_cfs": 8.55,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-28",
-   "old_cfs": 8.81,
-   "new_cfs": 8.81,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-27",
-   "old_cfs": 9.01,
-   "new_cfs": 9.01,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-26",
-   "old_cfs": 9.38,
-   "new_cfs": 9.38,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-25",
-   "old_cfs": 10.0,
-   "new_cfs": 10.0,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-24",
-   "old_cfs": 10.3,
-   "new_cfs": 10.3,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-23",
-   "old_cfs": 10.2,
-   "new_cfs": 10.2,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-22",
-   "old_cfs": 9.9,
-   "new_cfs": 9.9,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-21",
-   "old_cfs": 9.72,
-   "new_cfs": 9.72,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-20",
-   "old_cfs": 10.0,
-   "new_cfs": 10.0,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-19",
-   "old_cfs": 10.4,
-   "new_cfs": 10.4,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-18",
-   "old_cfs": 10.7,
-   "new_cfs": 10.7,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-17",
-   "old_cfs": 11.0,
-   "new_cfs": 11.0,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-16",
-   "old_cfs": 11.3,
-   "new_cfs": 11.3,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-15",
-   "old_cfs": 12.1,
-   "new_cfs": 12.1,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-14",
-   "old_cfs": 12.8,
-   "new_cfs": 12.8,
-   "seen_on": "2026-11-13"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-10-05",
-   "old_cfs": 7.44,
-   "new_cfs": 7.43,
-   "seen_on": "2026-11-09"
-  },
-  {
-   "short_name": "Tuolumne R Grand Canyon",
-   "site_id": "11274790",
-   "flow_date": "2026-09-30",
-   "old_cfs": 8.35,
-   "new_cfs": 8.33,
-   "seen_on": "2026-11-09"
-  },
-  {
-   "short_name": "Tuolumne R nr Hetch Hetchy",
-   "site_id": "11276500",
-   "flow_date": "2026-10-05",
-   "old_cfs": 56.9,
-   "new_cfs": 56.9,
-   "seen_on": "2026-11-03"
   }
  ]
 }
