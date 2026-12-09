@@ -1,4 +1,4 @@
-CHECKS FOR RUN 2026-12-08
+CHECKS FOR RUN 2026-12-09
 run_date gages matched
 -------- ----- -------
 2026-10-03 8 8
@@ -65,6 +65,7 @@ run_date gages matched
 2026-12-05 8 8
 2026-12-06 8 8
 2026-12-08 8 8
+2026-12-09 8 8
 SPATIAL    GAGE TO THE NEXT GAGE DOWNSTREAM (STRAIGHT LINE, KM)
 basin seq short_name next_downstream km
 ----- --- ---------- --------------- --
@@ -94,12 +95,12 @@ site_id gap_after gap_before missing_days
 DATA QA    PROVISIONAL AND APPROVED DAYS, AND VALUES USGS HAS REVISED
 short_name provisional_days approved_days revisions
 ---------- ---------------- ------------- ---------
-Tuolumne R Grand Canyon 102 24 26
-Tuolumne R nr Hetch Hetchy 94 32 32
-Big Creek nr Groveland 93 33 33
-Tuolumne R bl La Grange 126 0 124
-Tuolumne R at Modesto 126 0 0
-Merced R at Happy Isles 91 33 33
-Merced R at Pohono Bridge 126 0 0
-Stanislaus R at Ripon 126 0 0
+Tuolumne R Grand Canyon 103 24 26
+Tuolumne R nr Hetch Hetchy 95 32 32
+Big Creek nr Groveland 94 33 33
+Tuolumne R bl La Grange 127 0 124
+Tuolumne R at Modesto 127 0 0
+Merced R at Happy Isles 92 33 33
+Merced R at Pohono Bridge 127 0 0
+Stanislaus R at Ripon 127 0 0
 CHECKS COMPLETE
