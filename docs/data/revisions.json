@@ -1,6 +1,6 @@
 {
- "nights": 68,
- "gage_days": 1022,
+ "nights": 69,
+ "gage_days": 1030,
  "changes": [
   {
    "night": "2026-10-05",
@@ -1135,6 +1135,465 @@
    "first": 191.0,
    "old": 191.0,
    "new": 179.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-15",
+   "first": 230.0,
+   "old": 230.0,
+   "new": 244.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-16",
+   "first": 548.0,
+   "old": 548.0,
+   "new": 570.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-20",
+   "first": 818.0,
+   "old": 818.0,
+   "new": 824.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-21",
+   "first": 381.0,
+   "old": 381.0,
+   "new": 413.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-22",
+   "first": 532.0,
+   "old": 532.0,
+   "new": 556.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-23",
+   "first": 927.0,
+   "old": 927.0,
+   "new": 928.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-25",
+   "first": 873.0,
+   "old": 873.0,
+   "new": 874.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-26",
+   "first": 588.0,
+   "old": 588.0,
+   "new": 608.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-27",
+   "first": 346.0,
+   "old": 346.0,
+   "new": 381.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-28",
+   "first": 269.0,
+   "old": 269.0,
+   "new": 308.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-29",
+   "first": 248.0,
+   "old": 248.0,
+   "new": 287.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-30",
+   "first": 223.0,
+   "old": 223.0,
+   "new": 263.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-10-31",
+   "first": 208.0,
+   "old": 208.0,
+   "new": 248.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-01",
+   "first": 214.0,
+   "old": 214.0,
+   "new": 255.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-02",
+   "first": 213.0,
+   "old": 213.0,
+   "new": 253.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-03",
+   "first": 201.0,
+   "old": 201.0,
+   "new": 242.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-04",
+   "first": 186.0,
+   "old": 186.0,
+   "new": 226.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-05",
+   "first": 168.0,
+   "old": 168.0,
+   "new": 207.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-06",
+   "first": 160.0,
+   "old": 160.0,
+   "new": 198.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-07",
+   "first": 157.0,
+   "old": 157.0,
+   "new": 195.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-08",
+   "first": 152.0,
+   "old": 152.0,
+   "new": 190.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-09",
+   "first": 150.0,
+   "old": 150.0,
+   "new": 188.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-10",
+   "first": 148.0,
+   "old": 148.0,
+   "new": 186.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-11",
+   "first": 146.0,
+   "old": 146.0,
+   "new": 183.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-12",
+   "first": 146.0,
+   "old": 146.0,
+   "new": 183.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-13",
+   "first": 159.0,
+   "old": 159.0,
+   "new": 197.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-14",
+   "first": 171.0,
+   "old": 171.0,
+   "new": 210.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-15",
+   "first": 155.0,
+   "old": 155.0,
+   "new": 193.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-16",
+   "first": 191.0,
+   "old": 191.0,
+   "new": 231.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-17",
+   "first": 163.0,
+   "old": 163.0,
+   "new": 202.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-18",
+   "first": 204.0,
+   "old": 204.0,
+   "new": 241.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-19",
+   "first": 261.0,
+   "old": 261.0,
+   "new": 299.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-20",
+   "first": 189.0,
+   "old": 189.0,
+   "new": 229.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-21",
+   "first": 168.0,
+   "old": 168.0,
+   "new": 206.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-22",
+   "first": 166.0,
+   "old": 166.0,
+   "new": 205.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-23",
+   "first": 170.0,
+   "old": 170.0,
+   "new": 209.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-24",
+   "first": 160.0,
+   "old": 160.0,
+   "new": 198.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-25",
+   "first": 154.0,
+   "old": 154.0,
+   "new": 192.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-26",
+   "first": 152.0,
+   "old": 152.0,
+   "new": 190.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-27",
+   "first": 149.0,
+   "old": 149.0,
+   "new": 186.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-28",
+   "first": 152.0,
+   "old": 152.0,
+   "new": 189.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-29",
+   "first": 149.0,
+   "old": 149.0,
+   "new": 187.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-11-30",
+   "first": 153.0,
+   "old": 153.0,
+   "new": 191.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-01",
+   "first": 227.0,
+   "old": 227.0,
+   "new": 265.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-02",
+   "first": 208.0,
+   "old": 208.0,
+   "new": 249.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-03",
+   "first": 199.0,
+   "old": 199.0,
+   "new": 239.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-04",
+   "first": 186.0,
+   "old": 186.0,
+   "new": 226.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-05",
+   "first": 181.0,
+   "old": 181.0,
+   "new": 220.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-06",
+   "first": 175.0,
+   "old": 175.0,
+   "new": 214.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-07",
+   "first": 170.0,
+   "old": 170.0,
+   "new": 209.0
+  },
+  {
+   "night": "2026-12-11",
+   "site_id": "11290000",
+   "name": "Tuolumne R at Modesto",
+   "date": "2026-12-08",
+   "first": 166.0,
+   "old": 166.0,
+   "new": 205.0
   }
  ]
 }
