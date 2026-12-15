@@ -1,5 +1,5 @@
-JOB PARALLEL   2026-12-14 07:03:31 UTC
-OLD            cobc (GnuCOBOL) 3.1.2.0 · bdgroves/sierra-flow-cobol @ 7de20bd
+JOB PARALLEL   2026-12-15 12:11:45 UTC
+OLD            cobc (GnuCOBOL) 3.1.2.0 · bdgroves/sierra-flow-cobol @ 018a4e0
 NEW            sierraflow (C#) · .NET 8.0.428
 
 CASE night    2026-10-03       RC=0000  MATCH     76 lines  replay=prod
@@ -74,6 +74,7 @@ CASE night    2026-12-11       RC=0000  MATCH     76 lines  replay=prod
 CASE night    2026-12-12       RC=0000  MATCH     76 lines  replay=prod
 CASE night    2026-12-13       RC=0000  MATCH     76 lines  replay=prod
 CASE night    2026-12-14       RC=0000  MATCH     76 lines  replay=prod
+CASE night    2026-12-15       RC=0000  MATCH     76 lines  replay=prod
 CASE edge     stale-gage       RC=0004  MATCH     77 lines
 CASE edge     dead-gage        RC=0004  MATCH     76 lines
 CASE edge     flood            RC=0000  MATCH     76 lines
@@ -85,7 +86,6 @@ CASE edge     future-date      RC=0004  MATCH     77 lines
 CASE edge     out-of-order     RC=0000  MATCH     76 lines
 CASE edge     thirteen-gages   RC=0004  MATCH     89 lines
 CASE normals  synthetic-30yr   RC=0000  MATCH   1105 lines
-CASE normals  usgs-30yr        RC=0000  MATCH   2935 lines
 CASE normals  no-history       RC=0012  MATCH      3 lines
 
-JOB PARALLEL   ENDED  85 OF 85 CASES MATCH  10,291 LINES COMPARED
+JOB PARALLEL   ENDED  85 OF 85 CASES MATCH  7,432 LINES COMPARED

@@ -1,6 +1,6 @@
 {
- "nights": 72,
- "gage_days": 1054,
+ "nights": 73,
+ "gage_days": 1072,
  "changes": [
   {
    "night": "2026-10-05",
@@ -1594,6 +1594,636 @@
    "first": 166.0,
    "old": 166.0,
    "new": 205.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-01",
+   "first": 193.0,
+   "old": 193.0,
+   "new": 190.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-02",
+   "first": 158.0,
+   "old": 158.0,
+   "new": 151.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-03",
+   "first": 141.0,
+   "old": 141.0,
+   "new": 133.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-04",
+   "first": 137.0,
+   "old": 137.0,
+   "new": 129.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-05",
+   "first": 113.0,
+   "old": 113.0,
+   "new": 107.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-06",
+   "first": 111.0,
+   "old": 111.0,
+   "new": 105.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-07",
+   "first": 98.1,
+   "old": 98.1,
+   "new": 92.2
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-08",
+   "first": 92.6,
+   "old": 92.6,
+   "new": 87.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-09",
+   "first": 91.3,
+   "old": 91.3,
+   "new": 85.7
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-10",
+   "first": 90.3,
+   "old": 90.3,
+   "new": 84.8
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-11",
+   "first": 84.6,
+   "old": 84.6,
+   "new": 79.3
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11266500",
+   "name": "Merced R at Pohono Bridge",
+   "date": "2026-12-12",
+   "first": 78.8,
+   "old": 78.8,
+   "new": 73.8
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-16",
+   "first": 963.0,
+   "old": 963.0,
+   "new": 989.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-17",
+   "first": 1000.0,
+   "old": 1000.0,
+   "new": 1030.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-18",
+   "first": 858.0,
+   "old": 858.0,
+   "new": 883.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-19",
+   "first": 706.0,
+   "old": 706.0,
+   "new": 732.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-20",
+   "first": 532.0,
+   "old": 532.0,
+   "new": 553.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-21",
+   "first": 344.0,
+   "old": 344.0,
+   "new": 362.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-22",
+   "first": 522.0,
+   "old": 522.0,
+   "new": 543.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-23",
+   "first": 1030.0,
+   "old": 1030.0,
+   "new": 1060.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-24",
+   "first": 1050.0,
+   "old": 1050.0,
+   "new": 1080.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-25",
+   "first": 889.0,
+   "old": 889.0,
+   "new": 914.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-26",
+   "first": 728.0,
+   "old": 728.0,
+   "new": 755.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-27",
+   "first": 503.0,
+   "old": 503.0,
+   "new": 524.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-28",
+   "first": 352.0,
+   "old": 352.0,
+   "new": 369.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-29",
+   "first": 538.0,
+   "old": 538.0,
+   "new": 559.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-30",
+   "first": 1030.0,
+   "old": 1030.0,
+   "new": 1060.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-10-31",
+   "first": 1050.0,
+   "old": 1050.0,
+   "new": 1080.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-01",
+   "first": 896.0,
+   "old": 896.0,
+   "new": 921.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-02",
+   "first": 744.0,
+   "old": 744.0,
+   "new": 771.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-03",
+   "first": 522.0,
+   "old": 522.0,
+   "new": 543.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-04",
+   "first": 354.0,
+   "old": 354.0,
+   "new": 372.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-05",
+   "first": 286.0,
+   "old": 286.0,
+   "new": 301.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-06",
+   "first": 253.0,
+   "old": 253.0,
+   "new": 267.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-07",
+   "first": 289.0,
+   "old": 289.0,
+   "new": 305.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-08",
+   "first": 314.0,
+   "old": 314.0,
+   "new": 330.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-09",
+   "first": 310.0,
+   "old": 310.0,
+   "new": 326.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-10",
+   "first": 306.0,
+   "old": 306.0,
+   "new": 322.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-11",
+   "first": 303.0,
+   "old": 303.0,
+   "new": 319.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-12",
+   "first": 301.0,
+   "old": 301.0,
+   "new": 317.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-13",
+   "first": 305.0,
+   "old": 305.0,
+   "new": 321.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-14",
+   "first": 318.0,
+   "old": 318.0,
+   "new": 334.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-15",
+   "first": 306.0,
+   "old": 306.0,
+   "new": 322.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-16",
+   "first": 317.0,
+   "old": 317.0,
+   "new": 334.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-17",
+   "first": 313.0,
+   "old": 313.0,
+   "new": 330.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-18",
+   "first": 314.0,
+   "old": 314.0,
+   "new": 330.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-19",
+   "first": 373.0,
+   "old": 373.0,
+   "new": 392.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-20",
+   "first": 325.0,
+   "old": 325.0,
+   "new": 341.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-21",
+   "first": 244.0,
+   "old": 244.0,
+   "new": 259.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-22",
+   "first": 221.0,
+   "old": 221.0,
+   "new": 235.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-23",
+   "first": 210.0,
+   "old": 210.0,
+   "new": 223.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-24",
+   "first": 206.0,
+   "old": 206.0,
+   "new": 219.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-25",
+   "first": 202.0,
+   "old": 202.0,
+   "new": 215.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-26",
+   "first": 197.0,
+   "old": 197.0,
+   "new": 210.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-27",
+   "first": 196.0,
+   "old": 196.0,
+   "new": 208.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-28",
+   "first": 194.0,
+   "old": 194.0,
+   "new": 206.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-29",
+   "first": 193.0,
+   "old": 193.0,
+   "new": 206.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-11-30",
+   "first": 196.0,
+   "old": 196.0,
+   "new": 208.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-01",
+   "first": 205.0,
+   "old": 205.0,
+   "new": 218.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-02",
+   "first": 230.0,
+   "old": 230.0,
+   "new": 245.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-03",
+   "first": 216.0,
+   "old": 216.0,
+   "new": 230.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-04",
+   "first": 223.0,
+   "old": 223.0,
+   "new": 237.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-05",
+   "first": 222.0,
+   "old": 222.0,
+   "new": 235.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-06",
+   "first": 202.0,
+   "old": 202.0,
+   "new": 215.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-07",
+   "first": 195.0,
+   "old": 195.0,
+   "new": 208.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-08",
+   "first": 193.0,
+   "old": 193.0,
+   "new": 205.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-09",
+   "first": 191.0,
+   "old": 191.0,
+   "new": 204.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-10",
+   "first": 190.0,
+   "old": 190.0,
+   "new": 202.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-11",
+   "first": 188.0,
+   "old": 188.0,
+   "new": 201.0
+  },
+  {
+   "night": "2026-12-15",
+   "site_id": "11303000",
+   "name": "Stanislaus R at Ripon",
+   "date": "2026-12-12",
+   "first": 187.0,
+   "old": 187.0,
+   "new": 199.0
   }
  ]
 }
