@@ -1,5 +1,5 @@
-JOB PARALLEL   2026-12-15 12:11:45 UTC
-OLD            cobc (GnuCOBOL) 3.1.2.0 · bdgroves/sierra-flow-cobol @ 018a4e0
+JOB PARALLEL   2026-12-16 07:28:02 UTC
+OLD            cobc (GnuCOBOL) 3.1.2.0 · bdgroves/sierra-flow-cobol @ 336b306
 NEW            sierraflow (C#) · .NET 8.0.428
 
 CASE night    2026-10-03       RC=0000  MATCH     76 lines  replay=prod
