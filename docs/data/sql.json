@@ -1,106 +1,106 @@
 {
- "run_date": "2026-12-16",
- "nights_loaded": 72,
- "daily_rows": 1080,
- "revisions": 369,
+ "run_date": "2026-12-17",
+ "nights_loaded": 73,
+ "daily_rows": 1088,
+ "revisions": 396,
  "server": "Microsoft SQL Server 2022 (RTM-CU28-GDR) (KB5133578) - 16.0.4335.5 (X64) \n\tDec  2 2026 22:26:39 \n\tCopyright (C) 2022 Microsoft Corporation\n\tDeveloper Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>",
- "gage_nights_checked": 576,
- "gage_nights_matched": 576,
+ "gage_nights_checked": 584,
+ "gage_nights_matched": 584,
  "agreement": [
   {
    "site_id": "11264500",
-   "job_mean_30": 53.59,
-   "sql_mean_30": 53.59,
-   "job_min_30": 29.7,
-   "sql_min_30": 29.7,
+   "job_mean_30": 53.91,
+   "sql_mean_30": 53.91,
+   "job_min_30": 33.4,
+   "sql_min_30": 33.4,
    "job_max_30": 87.9,
    "sql_max_30": 87.9,
-   "job_trend_pct": -28.0,
-   "sql_trend_pct": -28.0,
+   "job_trend_pct": -26.7,
+   "sql_trend_pct": -26.7,
    "verdict": "MATCH"
   },
   {
    "site_id": "11266500",
-   "job_mean_30": 90.69,
-   "sql_mean_30": 90.69,
-   "job_min_30": 38.2,
-   "sql_min_30": 38.2,
+   "job_mean_30": 91.53,
+   "sql_mean_30": 91.53,
+   "job_min_30": 44.6,
+   "sql_min_30": 44.6,
    "job_max_30": 203.0,
    "sql_max_30": 203.0,
-   "job_trend_pct": -33.6,
-   "sql_trend_pct": -33.6,
+   "job_trend_pct": -30.8,
+   "sql_trend_pct": -30.8,
    "verdict": "MATCH"
   },
   {
    "site_id": "11274790",
-   "job_mean_30": 71.9,
-   "sql_mean_30": 71.9,
+   "job_mean_30": 72.45,
+   "sql_mean_30": 72.45,
    "job_min_30": 34.0,
    "sql_min_30": 34.0,
    "job_max_30": 168.0,
    "sql_max_30": 168.0,
-   "job_trend_pct": -33.1,
-   "sql_trend_pct": -33.1,
+   "job_trend_pct": -32.2,
+   "sql_trend_pct": -32.2,
    "verdict": "MATCH"
   },
   {
    "site_id": "11276500",
-   "job_mean_30": 50.23,
-   "sql_mean_30": 50.23,
+   "job_mean_30": 49.9,
+   "sql_mean_30": 49.9,
    "job_min_30": 45.4,
    "sql_min_30": 45.4,
    "job_max_30": 56.9,
    "sql_max_30": 56.9,
-   "job_trend_pct": 0.2,
-   "sql_trend_pct": 0.2,
+   "job_trend_pct": 0.1,
+   "sql_trend_pct": 0.1,
    "verdict": "MATCH"
   },
   {
    "site_id": "11284400",
-   "job_mean_30": 0.32,
-   "sql_mean_30": 0.32,
+   "job_mean_30": 0.11,
+   "sql_mean_30": 0.11,
    "job_min_30": 0.0,
    "sql_min_30": 0.0,
-   "job_max_30": 1.19,
-   "sql_max_30": 1.19,
-   "job_trend_pct": -48.3,
-   "sql_trend_pct": -48.3,
+   "job_max_30": 0.5,
+   "sql_max_30": 0.5,
+   "job_trend_pct": -58.8,
+   "sql_trend_pct": -58.8,
    "verdict": "MATCH"
   },
   {
    "site_id": "11289650",
-   "job_mean_30": 185.43,
-   "sql_mean_30": 185.43,
+   "job_mean_30": 185.5,
+   "sql_mean_30": 185.5,
    "job_min_30": 179.0,
    "sql_min_30": 179.0,
    "job_max_30": 195.0,
    "sql_max_30": 195.0,
-   "job_trend_pct": -3.8,
-   "sql_trend_pct": -3.8,
+   "job_trend_pct": -4.1,
+   "sql_trend_pct": -4.1,
    "verdict": "MATCH"
   },
   {
    "site_id": "11290000",
-   "job_mean_30": 211.57,
-   "sql_mean_30": 211.57,
+   "job_mean_30": 210.37,
+   "sql_mean_30": 210.37,
    "job_min_30": 186.0,
    "sql_min_30": 186.0,
    "job_max_30": 299.0,
    "sql_max_30": 299.0,
-   "job_trend_pct": -12.6,
-   "sql_trend_pct": -12.6,
+   "job_trend_pct": -10.2,
+   "sql_trend_pct": -10.2,
    "verdict": "MATCH"
   },
   {
    "site_id": "11303000",
-   "job_mean_30": 236.97,
-   "sql_mean_30": 236.97,
+   "job_mean_30": 232.43,
+   "sql_mean_30": 232.43,
    "job_min_30": 197.0,
    "sql_min_30": 197.0,
    "job_max_30": 392.0,
    "sql_max_30": 392.0,
-   "job_trend_pct": -11.1,
-   "sql_trend_pct": -11.1,
+   "job_trend_pct": -9.1,
+   "sql_trend_pct": -9.1,
    "verdict": "MATCH"
   }
  ],
@@ -189,6 +189,222 @@
   }
  ],
  "recent_revisions": [
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-15",
+   "old_cfs": 0.27,
+   "new_cfs": 0.06,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-14",
+   "old_cfs": 0.27,
+   "new_cfs": 0.06,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-13",
+   "old_cfs": 0.28,
+   "new_cfs": 0.07,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-12",
+   "old_cfs": 0.29,
+   "new_cfs": 0.07,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-11",
+   "old_cfs": 0.3,
+   "new_cfs": 0.08,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-10",
+   "old_cfs": 0.32,
+   "new_cfs": 0.08,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-09",
+   "old_cfs": 0.34,
+   "new_cfs": 0.09,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-08",
+   "old_cfs": 0.36,
+   "new_cfs": 0.1,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-07",
+   "old_cfs": 0.41,
+   "new_cfs": 0.12,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-06",
+   "old_cfs": 0.48,
+   "new_cfs": 0.15,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-05",
+   "old_cfs": 0.62,
+   "new_cfs": 0.21,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-04",
+   "old_cfs": 0.85,
+   "new_cfs": 0.32,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-03",
+   "old_cfs": 0.63,
+   "new_cfs": 0.22,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-02",
+   "old_cfs": 0.71,
+   "new_cfs": 0.25,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-12-01",
+   "old_cfs": 1.19,
+   "new_cfs": 0.5,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-30",
+   "old_cfs": 1.07,
+   "new_cfs": 0.46,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-29",
+   "old_cfs": 0.01,
+   "new_cfs": 0.0,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-28",
+   "old_cfs": 0.01,
+   "new_cfs": 0.0,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-27",
+   "old_cfs": 0.01,
+   "new_cfs": 0.0,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-26",
+   "old_cfs": 0.02,
+   "new_cfs": 0.0,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-25",
+   "old_cfs": 0.02,
+   "new_cfs": 0.0,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-24",
+   "old_cfs": 0.04,
+   "new_cfs": 0.0,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-23",
+   "old_cfs": 0.06,
+   "new_cfs": 0.01,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-22",
+   "old_cfs": 0.12,
+   "new_cfs": 0.02,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-21",
+   "old_cfs": 0.24,
+   "new_cfs": 0.05,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-20",
+   "old_cfs": 0.35,
+   "new_cfs": 0.1,
+   "seen_on": "2026-12-17"
+  },
+  {
+   "short_name": "Big Creek nr Groveland",
+   "site_id": "11284400",
+   "flow_date": "2026-11-19",
+   "old_cfs": 0.27,
+   "new_cfs": 0.09,
+   "seen_on": "2026-12-17"
+  },
   {
    "short_name": "Stanislaus R at Ripon",
    "site_id": "11303000",
@@ -451,222 +667,6 @@
    "flow_date": "2026-11-10",
    "old_cfs": 306.0,
    "new_cfs": 322.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-09",
-   "old_cfs": 310.0,
-   "new_cfs": 326.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-08",
-   "old_cfs": 314.0,
-   "new_cfs": 330.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-07",
-   "old_cfs": 289.0,
-   "new_cfs": 305.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-06",
-   "old_cfs": 253.0,
-   "new_cfs": 267.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-05",
-   "old_cfs": 286.0,
-   "new_cfs": 301.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-04",
-   "old_cfs": 354.0,
-   "new_cfs": 372.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-03",
-   "old_cfs": 522.0,
-   "new_cfs": 543.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-02",
-   "old_cfs": 744.0,
-   "new_cfs": 771.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-11-01",
-   "old_cfs": 896.0,
-   "new_cfs": 921.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-31",
-   "old_cfs": 1050.0,
-   "new_cfs": 1080.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-30",
-   "old_cfs": 1030.0,
-   "new_cfs": 1060.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-29",
-   "old_cfs": 538.0,
-   "new_cfs": 559.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-28",
-   "old_cfs": 352.0,
-   "new_cfs": 369.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-27",
-   "old_cfs": 503.0,
-   "new_cfs": 524.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-26",
-   "old_cfs": 728.0,
-   "new_cfs": 755.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-25",
-   "old_cfs": 889.0,
-   "new_cfs": 914.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-24",
-   "old_cfs": 1050.0,
-   "new_cfs": 1080.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-23",
-   "old_cfs": 1030.0,
-   "new_cfs": 1060.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-22",
-   "old_cfs": 522.0,
-   "new_cfs": 543.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-21",
-   "old_cfs": 344.0,
-   "new_cfs": 362.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-20",
-   "old_cfs": 532.0,
-   "new_cfs": 553.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-19",
-   "old_cfs": 706.0,
-   "new_cfs": 732.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-18",
-   "old_cfs": 858.0,
-   "new_cfs": 883.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-17",
-   "old_cfs": 1000.0,
-   "new_cfs": 1030.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Stanislaus R at Ripon",
-   "site_id": "11303000",
-   "flow_date": "2026-10-16",
-   "old_cfs": 963.0,
-   "new_cfs": 989.0,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Merced R at Pohono Bridge",
-   "site_id": "11266500",
-   "flow_date": "2026-12-12",
-   "old_cfs": 78.8,
-   "new_cfs": 73.8,
-   "seen_on": "2026-12-15"
-  },
-  {
-   "short_name": "Merced R at Pohono Bridge",
-   "site_id": "11266500",
-   "flow_date": "2026-12-11",
-   "old_cfs": 84.6,
-   "new_cfs": 79.3,
    "seen_on": "2026-12-15"
   }
  ]
