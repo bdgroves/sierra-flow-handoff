@@ -2,7 +2,7 @@
 
                                               SIERRA NEVADA WATERSHED ANALYSIS SYSTEM
                                             USGS STREAMFLOW DATA PROCESSING REPORT  V3.0
-                                                  RUN 2026-12-17 19:00:07 UTC
+                                                  RUN 2026-12-18 18:54:06 UTC
 
 ====================================================================================================================================
 
@@ -11,36 +11,36 @@ SECTION I: LATEST DAILY MEAN VS NORMAL FOR THE DATE
 
   SITE ID  STATION                    DATE             CFS      P10      P25   MEDIAN      P75      P90    % MED  CLASS
 ------------------------------------------------------------------------------------------------------------------------------------
-  11274790 Tuolumne R Grand Canyon    2026-12-16     51.50    18.62    35.85    72.50   146.50   323.40    71.0%  NORMAL
-  11276500 Tuolumne R nr Hetch Hetchy 2026-12-16     46.10    37.13    42.13    51.80    55.15    80.79    89.0%  NORMAL
-  11284400 Big Creek nr Groveland     2026-12-16      0.06     0.00     0.12     0.64     2.06     9.92     9.4%  BELOW NORMAL
-  11289650 Tuolumne R bl La Grange    2026-12-16    185.00   165.10   175.00   246.00   366.00  1510.10    75.2%  NORMAL
-  11290000 Tuolumne R at Modesto      2026-12-16    195.00   203.00   232.25   342.00   455.25  1542.00    57.0%  MUCH BELOW NORMAL
-  11264500 Merced R at Happy Isles    2026-12-16     39.30    14.14    27.10    47.05    79.50   178.50    83.5%  NORMAL
-  11266500 Merced R at Pohono Bridge  2026-12-16     63.50    25.05    50.70    94.10   158.00   391.80    67.5%  NORMAL
-  11303000 Stanislaus R at Ripon      2026-12-16    198.00   206.10   263.50   334.00   425.25   920.80    59.3%  MUCH BELOW NORMAL
+  11274790 Tuolumne R Grand Canyon    2026-12-17     50.20    18.08    37.55    72.50   147.50   320.40    69.2%  NORMAL
+  11276500 Tuolumne R nr Hetch Hetchy 2026-12-17     46.10    37.13    41.90    51.95    56.00    93.94    88.7%  NORMAL
+  11284400 Big Creek nr Groveland     2026-12-17      0.06     0.00     0.20     0.66     2.18     9.13     9.1%  BELOW NORMAL
+  11289650 Tuolumne R bl La Grange    2026-12-17    185.00   166.00   174.00   246.00   363.75  1560.50    75.2%  NORMAL
+  11290000 Tuolumne R at Modesto      2026-12-17    193.00   203.00   229.75   348.00   452.00  1542.00    55.5%  MUCH BELOW NORMAL
+  11264500 Merced R at Happy Isles    2026-12-17     38.30    15.46    28.00    47.85    79.50   163.80    80.0%  NORMAL
+  11266500 Merced R at Pohono Bridge  2026-12-17     62.10    25.55    52.65    96.70   158.75   366.00    64.2%  NORMAL
+  11303000 Stanislaus R at Ripon      2026-12-17    198.00   206.00   263.50   338.50   439.50   922.60    58.5%  MUCH BELOW NORMAL
 
 SECTION II: LAST 30 DAYS VS NORMAL FOR THOSE DATES
   % NORMAL = 30-DAY TOTAL FLOW / TOTAL OF THE DAILY MEDIANS. TREND = LAST 7 DAYS VS THE 7 BEFORE, +/-10% OR MORE.
 
   SITE ID   STATION                    DAYS    MEAN CFS    MIN CFS    MAX CFS  % NORMAL DAYS<P10 DAYS>P90  7-DAY TREND
 ------------------------------------------------------------------------------------------------------------------------------------
-  11274790  Tuolumne R Grand Canyon      30       72.45      34.00     168.00    131.0%        0        0  FALLING    -32.2%
-  11276500  Tuolumne R nr Hetch Hetchy   30       49.90      45.40      56.90     91.1%        0        0  STEADY
-  11284400  Big Creek nr Groveland       30        0.11       0.00       0.50     69.2%        0        0  STEADY
-  11289650  Tuolumne R bl La Grange      30      185.50     179.00     195.00     75.9%        0        0  STEADY
-  11290000  Tuolumne R at Modesto        30      210.37     186.00     299.00     66.3%        5        0  FALLING    -10.2%
-  11264500  Merced R at Happy Isles      30       53.91      33.40      87.90    144.1%        0        0  FALLING    -26.7%
-  11266500  Merced R at Pohono Bridge    30       91.53      44.60     203.00    137.9%        0        0  FALLING    -30.8%
-  11303000  Stanislaus R at Ripon        30      232.43     197.00     392.00     76.9%        8        0  STEADY
+  11274790  Tuolumne R Grand Canyon      30       72.77      34.00     168.00    129.8%        0        0  FALLING    -31.1%
+  11276500  Tuolumne R nr Hetch Hetchy   30       49.61      45.40      56.90     91.0%        0        0  STEADY
+  11284400  Big Creek nr Groveland       30        0.11       0.00       0.50     61.6%        0        0  STEADY
+  11289650  Tuolumne R bl La Grange      30      185.57     179.00     195.00     75.9%        0        0  STEADY
+  11290000  Tuolumne R at Modesto        30      210.07     186.00     299.00     65.9%        6        0  STEADY
+  11264500  Merced R at Happy Isles      30       54.01      33.40      87.90    141.8%        0        0  FALLING    -25.6%
+  11266500  Merced R at Pohono Bridge    30       92.07      44.60     203.00    135.4%        0        0  FALLING    -29.2%
+  11303000  Stanislaus R at Ripon        30      228.03     197.00     392.00     75.2%        9        0  STEADY
 
 SECTION III: WATERSHED BASINS
   GAGES ON ONE RIVER MEASURE THE SAME WATER, SO THEY ARE NOT ADDED. THE LOWEST GAGE IS WHAT LEAVES THE BASIN.
 
   BASIN       GAGES   LOWEST GAGE (BASIN OUTFLOW)       CFS  CLASS             MUCH BELOW  BELOW NORMAL  ABOVE MUCH ABOVE
 ------------------------------------------------------------------------------------------------------------------------------------
-  TUOLUMNE      5     Tuolumne R at Modesto          195.00  MUCH BELOW NORMAL          1      1      3      0          0
-  MERCED        2     Merced R at Pohono Bridge       63.50  NORMAL                     0      0      2      0          0
+  TUOLUMNE      5     Tuolumne R at Modesto          193.00  MUCH BELOW NORMAL          1      1      3      0          0
+  MERCED        2     Merced R at Pohono Bridge       62.10  NORMAL                     0      0      2      0          0
   STANISLAUS    1     Stanislaus R at Ripon          198.00  MUCH BELOW NORMAL          1      0      0      0          0
 
 SECTION IV: RUN SUMMARY
